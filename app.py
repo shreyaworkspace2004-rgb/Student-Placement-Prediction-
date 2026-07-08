@@ -15,7 +15,7 @@ if not os.path.exists(MODEL_PATH):
     st.stop()
 
 # Load model
-model = joblib.load("models/placement_model.pkl")
+model = joblib.load(MODEL_PATH)
 
 # Page settings
 st.set_page_config(
